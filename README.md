@@ -89,3 +89,11 @@ Conclusion
 The Floyd–Warshall algorithm was successfully implemented in Python. It calculates the shortest paths between every pair of vertices by updating the distance matrix using intermediate vertices. It is useful for solving all-pairs shortest-path problems in weighted graphs.
 
 Practical 12:
+
+Summary
+The Travelling Salesman Problem (TSP) finds the minimum-cost tour in which a salesman visits every city exactly once and returns to the starting city. The program uses brute force to generate all possible routes and calculate their total costs. It then selects the route with the minimum cost.
+Time Complexity: O(n!)
+Space Complexity: O(n), excluding the storage used by the graph and permutation iterator.
+
+Conclusion:
+The Travelling Salesman Problem was successfully implemented in Python. The algorithm examines all possible routes, calculates their travel costs, and identifies the minimum-cost tour. This method provides the optimal solution for small numbers of cities, but its execution time increases rapidly as the number of cities grows.
