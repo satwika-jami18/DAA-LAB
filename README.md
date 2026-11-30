@@ -69,7 +69,7 @@ Conclusion:
 In this implementation, Prim’s Algorithm successfully connects all the vertices with the minimum possible total cost. It is easy to understand because it grows the MST step by step from a starting vertex. Prim’s Algorithm is useful in real-world applications such as computer networks, road connections, and communication systems, where we need to connect multiple points while keeping the overall cost low. The simple implementation used here has a time complexity of O(V²).
 
 
-Practical 10:
+Practical 5:
 
 Summary: 
 The 0/1 Knapsack problem is implemented using dynamic programming to find the maximum value of items within a given weight capacity. It stores intermediate results in a table to avoid repeated calculations. The algorithm efficiently selects items to maximize the total value without exceeding the knapsack capacity.
@@ -78,3 +78,14 @@ Conclusion:
 
 The 0/1 Knapsack problem was successfully implemented using the dynamic programming technique in Python. In this method, a table is used to store the solutions to smaller subproblems and avoid repeated calculations. For each item, the algorithm decides whether to include or exclude it based on its weight and value. The main objective is to maximize the total value of the selected items without exceeding the given knapsack capacity. For the given input, the maximum value obtained is 9. This method is efficient for solving the knapsack problem compared to the basic recursive approach because it avoids recalculating the same subproblems.
 
+Practical 11:
+
+summary
+The Floyd–Warshall algorithm is used to find the shortest distances between all pairs of vertices in a weighted graph. It uses dynamic programming to check whether a shorter path exists through an intermediate vertex. The distance matrix is updated whenever a shorter path is found. The algorithm can handle negative edge weights but does not work correctly when the graph contains a negative-weight cycle.
+Time Complexity: O(n^3)
+Space Complexity: O(n^2)
+
+Conclusion
+The Floyd–Warshall algorithm was successfully implemented in Python. It calculates the shortest paths between every pair of vertices by updating the distance matrix using intermediate vertices. It is useful for solving all-pairs shortest-path problems in weighted graphs.
+
+Practical 12:
